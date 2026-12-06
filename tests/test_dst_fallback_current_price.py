@@ -6,9 +6,9 @@ from datetime import datetime, timedelta, timezone
 
 import pytest
 from homeassistant.util import dt as dt_utils
+from test_sensor_concurrency import ControlledHass, _sensor
 
 from custom_components.energidataservice.const import CONF_RESOLUTION, INTERVAL
-from test_sensor_concurrency import ControlledHass, _sensor
 
 CEST = timezone(timedelta(hours=2))
 CET = timezone(timedelta(hours=1))
